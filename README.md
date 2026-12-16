@@ -1,7 +1,7 @@
 
 # PLUMIA — Gameplay Prototype
 
-![Plumia Banner](screenshots/banner.png)
+![Plumia Banner](screenshots/PlumiaBanner.png)
 
 > Fight. Move. Adapt.
 
@@ -98,29 +98,33 @@ sense of progression and momentum.
 
 ### Combat
 
-![Combat](screenshots/combat.jpg)
+![Combat](screenshots/Plumia4.png)
 
 ### Movement
 
-![Movement](screenshots/movement.jpg)
+![Movement](screenshots/Plumia5.webp)
 
 ### Card-Based Progression
 
-![Card Selection](screenshots/card-selection.jpg)
+![Card Selection](screenshots/Plumia1.png)
 
 ### Style Ranking
 
-![Style Ranking](screenshots/style-ranking.jpg)
+![Style Ranking](screenshots/Plumia2.png)
 
 ## My Contributions
 
 - Game concept and gameplay design.
 - Combat and movement mechanic specification.
 - Card-based progression design.
-- Style ranking and adaptive music design.
 - Gameplay system integration.
 - Parameter configuration and balancing.
 - Playtesting and iterative refinement.
+
+## My Teammate Contributions
+
+- Game art and animation
+- Style ranking and adaptive music design.
 
 ## Development Approach
 
